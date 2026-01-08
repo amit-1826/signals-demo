@@ -1,12 +1,14 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { Counter } from "./counter/counter";
+import { Channel } from "./channel/channel";
+import { Computed } from "./computed/computed";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
+  imports: [Counter, Channel, Computed]
 })
-export class App {
-  protected readonly title = signal('signals-demo');
+export class App{
+  total = 0;
 }
